@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T21:06:24.112Z",
+  "generatedAt": "2026-12-17T05:55:23.420Z",
   "currency": "JPY",
   "routes": [
     {
@@ -19,28 +19,28 @@
       "byDate": [
         {
           "date": "2026-10-15",
-          "daysToDeparture": -62,
+          "daysToDeparture": -63,
           "price": null,
           "provider": null,
           "ts": null
         },
         {
           "date": "2026-10-16",
-          "daysToDeparture": -61,
+          "daysToDeparture": -62,
           "price": null,
           "provider": null,
           "ts": null
         },
         {
           "date": "2026-10-17",
-          "daysToDeparture": -60,
+          "daysToDeparture": -61,
           "price": null,
           "provider": null,
           "ts": null
         },
         {
           "date": "2026-10-18",
-          "daysToDeparture": -59,
+          "daysToDeparture": -60,
           "price": null,
           "provider": null,
           "ts": null
@@ -76,35 +76,35 @@
       "byDate": [
         {
           "date": "2026-11-01",
-          "daysToDeparture": -45,
+          "daysToDeparture": -46,
           "price": null,
           "provider": null,
           "ts": null
         },
         {
           "date": "2026-11-02",
-          "daysToDeparture": -44,
+          "daysToDeparture": -45,
           "price": null,
           "provider": null,
           "ts": null
         },
         {
           "date": "2026-11-03",
-          "daysToDeparture": -43,
+          "daysToDeparture": -44,
           "price": null,
           "provider": null,
           "ts": null
         },
         {
           "date": "2026-11-04",
-          "daysToDeparture": -42,
+          "daysToDeparture": -43,
           "price": null,
           "provider": null,
           "ts": null
         },
         {
           "date": "2026-11-05",
-          "daysToDeparture": -41,
+          "daysToDeparture": -42,
           "price": null,
           "provider": null,
           "ts": null
@@ -141,21 +141,21 @@
       "byDate": [
         {
           "date": "2026-11-18",
-          "daysToDeparture": -28,
+          "daysToDeparture": -29,
           "price": null,
           "provider": null,
           "ts": null
         },
         {
           "date": "2026-11-19",
-          "daysToDeparture": -27,
+          "daysToDeparture": -28,
           "price": null,
           "provider": null,
           "ts": null
         },
         {
           "date": "2026-11-20",
-          "daysToDeparture": -26,
+          "daysToDeparture": -27,
           "price": null,
           "provider": null,
           "ts": null
@@ -191,7 +191,7 @@
       "byDate": [
         {
           "date": "2026-12-06",
-          "daysToDeparture": -10,
+          "daysToDeparture": -11,
           "price": null,
           "provider": null,
           "ts": null
@@ -227,28 +227,28 @@
       "byDate": [
         {
           "date": "2026-12-08",
-          "daysToDeparture": -8,
+          "daysToDeparture": -9,
           "price": null,
           "provider": null,
           "ts": null
         },
         {
           "date": "2026-12-09",
-          "daysToDeparture": -7,
+          "daysToDeparture": -8,
           "price": null,
           "provider": null,
           "ts": null
         },
         {
           "date": "2026-12-10",
-          "daysToDeparture": -6,
+          "daysToDeparture": -7,
           "price": null,
           "provider": null,
           "ts": null
         },
         {
           "date": "2026-12-11",
-          "daysToDeparture": -5,
+          "daysToDeparture": -6,
           "price": null,
           "provider": null,
           "ts": null
@@ -278,7 +278,7 @@
       "nights": 2,
       "adults": 1,
       "radiusKm": 1.5,
-      "daysToCheckIn": 236,
+      "daysToCheckIn": 235,
       "latest": null,
       "latestMedian": null,
       "latestHotelCount": 0,
